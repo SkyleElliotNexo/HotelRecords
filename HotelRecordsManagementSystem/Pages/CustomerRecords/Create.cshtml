@@ -1,0 +1,68 @@
+﻿@page
+@model HotelRecordsManagementSystem.Pages.CustomerRecords.CreateModel
+
+@{
+    ViewData["Title"] = "Create";
+}
+
+<h1>Create</h1>
+
+<h4>Customers</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <span class="text-danger">*</span>
+                <label asp-for="Customers.FirstName" class="control-label"></label>
+                <input asp-for="Customers.FirstName" class="form-control" aria-required="true"/>
+                <span asp-validation-for="Customers.FirstName" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <span class="text-danger">*</span>
+                <label asp-for="Customers.LastName" class="control-label"></label>
+                <input asp-for="Customers.LastName" class="form-control" aria-required="true"/>
+                <span asp-validation-for="Customers.LastName" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Customers.Email" class="control-label"></label>
+                <input asp-for="Customers.Email" class="form-control" />
+                <span asp-validation-for="Customers.Email" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <span class="text-danger">*</span>
+                <label asp-for="Customers.ContactNumber" class="control-label"></label>
+                <input asp-for="Customers.ContactNumber" class="form-control" aria-required="true"/>
+                <span asp-validation-for="Customers.ContactNumber" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Customers.CheckIn" class="control-label"></label>
+                <input asp-for="Customers.CheckIn" class="form-control" />
+                <span asp-validation-for="Customers.CheckIn" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Customers.CheckOut" class="control-label"></label>
+                <input asp-for="Customers.CheckOut" class="form-control" />
+                <span asp-validation-for="Customers.CheckOut" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <span class="text-danger">*</span>
+                <label asp-for="Customers.RoomNumber" class="control-label"></label>
+                <input asp-for="Customers.RoomNumber" class="form-control" aria-required="true"/>
+                <span asp-validation-for="Customers.RoomNumber" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-page="Index">Back to List</a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

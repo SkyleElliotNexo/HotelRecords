@@ -1,0 +1,65 @@
+﻿@page
+@model HotelRecordsManagementSystem.Pages.EmployeeRecords.CreateModel
+
+@{
+    ViewData["Title"] = "Create";
+}
+
+<h1>Create</h1>
+
+<h4>Hotel_Employees</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <span class="text-danger">*</span>
+                <label asp-for="Hotel_Employees.FirstName" class="control-label"></label>
+                <input asp-for="Hotel_Employees.FirstName" class="form-control" aria-required="true"/>
+                <span asp-validation-for="Hotel_Employees.FirstName" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <span class="text-danger">*</span>
+                <label asp-for="Hotel_Employees.LastName" class="control-label"></label>
+                <input asp-for="Hotel_Employees.LastName" class="form-control" aria-required="true"/>
+                <span asp-validation-for="Hotel_Employees.LastName" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <span class="text-danger">*</span>
+                <label asp-for="Hotel_Employees.EmployeeAge" class="control-label"></label>
+                <input asp-for="Hotel_Employees.EmployeeAge" class="form-control" aria-required="true"/>
+                <span asp-validation-for="Hotel_Employees.EmployeeAge" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <span class="text-danger">*</span>
+                <label asp-for="Hotel_Employees.Gender" class="control-label"></label>
+                <input asp-for="Hotel_Employees.Gender" class="form-control" aria-required="true"/>
+                <span asp-validation-for="Hotel_Employees.Gender" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <span class="text-danger">*</span>
+                <label asp-for="Hotel_Employees.DepartmentID" class="control-label"></label>
+                <input asp-for="Hotel_Employees.DepartmentID" class="form-control" aria-required="true"/>
+                <span asp-validation-for="Hotel_Employees.DepartmentID" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <span class="text-danger">*</span>
+                <label asp-for="Hotel_Employees.HiredDate" class="control-label"></label>
+                <input asp-for="Hotel_Employees.HiredDate" class="form-control" aria-required="true"/>
+                <span asp-validation-for="Hotel_Employees.HiredDate" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-page="Index">Back to List</a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}
